@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>  
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.1/css/all.css"> 
+    <title>BookMyShow</title>
+</head>
+<body class="bg-dark">
+    <div class="container-fluid p-0 m-0">
+    <!-- Navbar -->
+
+        <nav class="d-flex mt-auto text-white p-2 align-items-center w-100" style="background-color: #35363f;">
+            <div class="ms-2"><h4 class="fw-bold">BookMy<span class="text-danger">Movie</span></h4></div>
+            <!-- <div class="d-flex gap-4 me-5">
+                <a href="#" class="text-white text-decoration-none">About</a>
+                <a href="#" class="text-white text-decoration-none">Skills</a>
+                <a href="#" class="text-white text-decoration-none">Projects</a>
+                <a href="#" class="text-white text-decoration-none">Contact</a>
+            </div> -->
+            <div class="d-flex mx-5">
+              <input class="form-control mx-auto rounded-pill" type="search" placeholder="Search for movies, shows, events" aria-label="Search" style="width: 600px;"> 
+            </div>   
+            <div class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Location
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#">Kochi</a></li>
+                <li><a class="dropdown-item" href="#">Palakkad</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Others</a></li>
+              </ul>
+            </div>                  
+        </nav>
+
+    <!-- Profile -->
+
+    <div style="background-image: url(bg2.jpg) ; width: 100%; background-size: cover; height: 80vh;" class="d-flex justify-content-center align-items-center text-center text-white">
+        <div class="w-80">
+          <h1 class="fw-bold">Your Guide To Book Movie Tickets</h1>
+          <p class="mt-4">This blog is focused on movies and movie ticket booking, helping users stay updated with the latest films, show timings, 
+            and booking-related information. I share simple guides, tips, and insights on how to choose shows, book tickets easily, and plan a 
+            smooth theater experience. The goal of this blog is to make movie ticket booking clearer and more convenient, while also sharing thoughts 
+            and updates that enhance the overall movie-going experience.</p>      
+        </div>
+    </div>
+
+    <!-- About Me
+
+    <div class="container d-flex justify-content-center text-white py-3 mt-5">
+
+        <h2 class="fw-bold mb-4">About</h2>
+
+        <div class="card my-5" style="max-width: 8000px; background-color: black;">
+          <div class="row g-0">
+            <div class="col-md-4">
+               <img src="img2.png" class="img-fluid w-120 h-100 rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <p class="card-text">Creative and detail-oriented Full-Stack Web Developer with a strong track record of designing and delivering high-quality, 
+                        scalable web applications. Skilled in translating complex requirements into intuitive, user-friendly solutions while maintaining performance 
+                        and security standards. Adept at collaborating with cross-functional teams, solving challenging problems, and adapting quickly to new tools and trends. 
+                        Passionate about continuous learning and committed to delivering impactful digital experiences that meet both business goals and user needs</p>
+                        <div class="row mt-4">
+                            <div class="col-6">
+                                <div class="d-flex">
+                                    <h5 class="fw-bold me-2">Name </h5>
+                                    <p>Sudhi D</p>
+                                </div>
+                                <div class="d-flex">
+                                    <h5 class="fw-bold me-2">Age </h5>
+                                    <p>22</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="d-flex">
+                                    <h5 class="fw-bold me-2">Location </h5>
+                                    <p>Kochi</p>
+                                </div>
+                                <div class="d-flex">
+                                    <h5 class="fw-bold me-2">Education </h5>
+                                    <p>BCA, SNGC</p>
+                                </div>
+                            </div>
+                            
+                            <div class="col-6 d-flex mt-4">
+                                    <button class="btn btn-outline-light rounded me-4">9746692485</button>
+                                    <button class="btn btn-outline-light rounded" style="margin-left: 200px;">Sudhidevadas5@gmail.com</button>
+                            </div>
+                        </div>
+                </div>
+            </div>
+           </div>
+        </div>
+    </div>
+    
+    Skills 
+
+  <div class="container mt-3 shadow p-4 text-white" id="skills">
+    <h2 class="text-center fw-bold mb-4 text-white">My Skills</h2>
+    <div class="row">
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>HTML</span>
+          <span>100%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-danger" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>CSS</span>
+          <span>60%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-warning" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>   
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>JavaScript</span>
+          <span>70%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-success" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>Python</span>
+          <span>80%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-info" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>Django</span>
+          <span>55%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-dark" role="progressbar" style="width: 55%" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>React</span>
+          <span>40%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-secondary" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>    
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>REST API</span>
+          <span>60%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-secondary" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div> 
+      <div class="col-6 mb-3">
+        <div class="justify-content-between d-flex">
+          <span>VERSION CONTROL(Git/Github)</span>
+          <span>50%</span>
+        </div>
+        <div class="progress" style="height: 20px;">
+           <div class="progress-bar progress-bar-striped bg-secondary" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>                        
+    </div>
+      </div> -->
+
+<!-- Upcoming Movies -->  
+
+<div class="container mt-5 text-white shadow pb-4" id="works">
+  <h2 class="text-center fw-bold pt-3">Upcoming Movies</h2>
+
+  <div class="row text-center mt-4">
+    
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="aadu3.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Aadu 3</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="Drishyam_3.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Drishyam 3</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="patriot.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Patriot</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="durandar2.jpeg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Durandar 2</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="toxic.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Toxic</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="iamgame.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>I Am Game</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>    
+
+  </div>
+</div>
+
+<!-- New Movies -->
+
+<div class="container mt-5 text-white shadow pb-4" id="works">
+  <h2 class="text-center fw-bold pt-3">New Movies</h2>
+
+  <div class="row text-center mt-4">
+    
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="Aashaan.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Aashaan</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="eko.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Eko</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="Sarvam_Maya.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Sarvam Maya</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="prekhambanam.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Prekhambanam</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="ashakal_aayiram.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Ashakal Aayiram</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="p-3">
+        <img src="Chatha_Pacha.jpg" width="250px" class="img-fluid mb-2" alt="">
+        <h4>Chatha Pacha</h4>
+        <button class="btn btn-outline-light">Book Now</button>
+      </div>
+    </div>    
+
+  </div>
+</div>
+
+<!-- Footer -->
+<div class="container-fluid p-3 mt-2 text-center text-white bg-dark align-items-center">
+    <p class="mb-0">Copyright 2026 © Bigtree Entertainment Pvt. Ltd. All Rights Reserved.</p>
+    <p class="mb-0">The content and images used on this site are copyright protected and copyrights vests with the respective owners. 
+      The usage of the content and images on this website is intended to promote the works and no endorsement of the artist shall be implied.</p>
+      <p>Unauthorized use is prohibited and punishable by law.</p>
+</div>
+
+
+    </div>
+</body>
+</html>
